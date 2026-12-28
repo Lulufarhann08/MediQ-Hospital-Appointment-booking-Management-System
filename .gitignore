@@ -1,0 +1,11 @@
+clinic/__pycache__
+MediQ/__pycache__
+venv
+.vscode/
+.idea/
+.env
+__pycache__/
+**/__pycache__/
+*.py[cod]
+db.sqlite3
+env/

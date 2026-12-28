@@ -1,0 +1,52 @@
+###
+get http://127.0.0.1:8000/doctors/
+Accept: application/json
+
+###
+post http://127.0.0.1:8000/doctors/
+Content-Type: application/json 
+
+{
+    "doctor_name" : "abc",
+    "specialization": "Optometry",
+    "experiance": 8,
+    "hospital" : "Aster Mims",
+    "consultation_fee": 500
+}
+
+###
+get http://127.0.0.1:8000/doctors/4/
+Accept: application/json
+
+###
+put http://127.0.0.1:8000/doctors/3/
+Content-Type: application/json 
+
+{
+  "id": 3,
+  "doctor_name": "Chandran",
+  "specialization": "Cardiology",
+  "experiance": 20,
+  "hospital": "Iqra",
+  "consultation_fee": 800,
+  "available": true
+}
+
+###
+delete http://127.0.0.1:8000/doctors/4/
+
+###
+get http://127.0.0.1:8000/appointment/
+Accept: application/json
+
+###
+post http://127.0.0.1:8000/appointment/
+Content-Type: application/json
+
+{
+  "patient_name" : "suranya",
+  "phone" : "9876543211",
+  "doctor_id": 1,
+  "appoinment_date" : "2026-12-27",
+  "problem" : "Fever"
+}
