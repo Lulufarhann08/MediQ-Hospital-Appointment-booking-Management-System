@@ -22,5 +22,6 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('doctors/', views.DoctorListCreateView.as_view()),
     path('doctors/<int:pk>/', views.DoctorRetrieveUpdateDelete.as_view()),
-    path('appointment/', views.AppointmnetListCreateView.as_view())
+    path('appointment/', views.AppointmnetListCreateView.as_view()),
+    path('appointment/<int:pk>/', views.AppointmentDeleteview.as_view())
 ]

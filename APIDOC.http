@@ -44,9 +44,12 @@ post http://127.0.0.1:8000/appointment/
 Content-Type: application/json
 
 {
-  "patient_name" : "suranya",
-  "phone" : "9876543211",
-  "doctor_id": 1,
-  "appoinment_date" : "2026-12-27",
-  "problem" : "Fever"
+  "patient_name" : "Basheer",
+  "phone" : "9876543225",
+  "doctor_id": 2,
+  "appointment_date" :"2026-12-20",
+  "problem" : "cold"
 }
+
+###
+delete http://127.0.0.1:8000/appointment/9/
